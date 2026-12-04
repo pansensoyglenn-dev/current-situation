@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>History of Algorithms – From Ancient Times to AI – Poetic Codes</title>
+<meta name="description" content="From Euclid’s greatest common divisor to transformers and quantum algorithms, this is the long story of how step-by-step methods became the engines of modern co">
+<meta name="keywords" content="Programming, essay, poetic bytes, glenn pansensoy">
+<meta name="author" content="Glenn Junsay Pansensoy">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://current-situation.vercel.app/articles/history-of-algorithms-from-ancient-times-to-ai.html">
+<meta name="google-adsense-account" content="ca-pub-6428799122405621">
+<meta property="og:site_name" content="The Commonplace">
+<meta property="og:title" content="History of Algorithms – From Ancient Times to AI">
+<meta property="og:description" content="From Euclid’s greatest common divisor to transformers and quantum algorithms, this is the long story of how step-by-step methods became the engines of modern co">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://current-situation.vercel.app/articles/history-of-algorithms-from-ancient-times-to-ai.html">
+<meta property="og:image" content="https://poetic-codes.pages.dev/og-default.png">
+<meta property="article:section" content="Programming">
+<meta property="article:published_time" content="2026-12-04T00:59:10.685Z">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@PoeticGlenn">
+<meta name="twitter:creator" content="@PoeticGlenn">
+<meta name="twitter:title" content="History of Algorithms – From Ancient Times to AI">
+<meta name="twitter:description" content="From Euclid’s greatest common divisor to transformers and quantum algorithms, this is the long story of how step-by-step methods became the engines of modern co">
+<meta name="twitter:image" content="https://poetic-codes.pages.dev/og-default.png">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Crimson+Pro:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"History of Algorithms – From Ancient Times to AI","author":{"@type":"Person","name":"Glenn Junsay Pansensoy","url":"https://x.com/PoeticGlenn","sameAs":["https://x.com/PoeticGlenn","https://www.youtube.com/@PoeticBytes"]},"publisher":{"@type":"Organization","name":"Poetic Codes","url":"https://poetic-codes.pages.dev/","sameAs":["https://x.com/PoeticGlenn","https://www.youtube.com/@PoeticBytes"]},"datePublished":"2026-12-04T00:59:10.685Z","description":"From Euclid’s greatest common divisor to transformers and quantum algorithms, this is the long story of how step-by-step methods became the engines of modern co","articleSection":"Programming","mainEntityOfPage":"https://current-situation.vercel.app/articles/history-of-algorithms-from-ancient-times-to-ai.html","image":"https://poetic-codes.pages.dev/og-default.png"}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6428799122405621" crossorigin="anonymous"></script>
+<style>
+body{background:#0b0f17;color:#e6edf7;font-family:"Crimson Pro",Georgia,serif;font-size:1.2rem;max-width:720px;margin:0 auto;padding:1.5rem 1.25rem 3rem;line-height:1.8;overflow-wrap:break-word;}
+h1{font-family:"Cinzel Decorative",serif;font-size:clamp(1.3rem,5vw,2rem);line-height:1.3;margin:.5rem 0 .8rem;color:#fff;}
+h2,h3{font-family:"Cinzel Decorative",serif;color:#fff;line-height:1.35;margin:2rem 0 .8rem;font-size:1.25rem;}
+.meta{font-size:0.78rem;color:#8fa6c7;margin-bottom:1.5rem;font-family:monospace;}
+article p{text-align:left;hyphens:none;-webkit-hyphens:none;margin:0 0 1.3rem;}
+article li{margin-bottom:.5rem;}
+blockquote{margin:1.5rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid #74b9e8;color:#c9d6ea;font-style:italic;}
+a{color:#74b9e8;}
+img{max-width:100%;height:auto;border-radius:10px;}
+video{max-width:100%;border-radius:12px;}
+audio{width:100%;}
+iframe{max-width:100%;border-radius:12px;}
+.back{display:inline-block;margin-bottom:.5rem;font-size:0.8rem;font-family:monospace;color:#74b9e8;text-decoration:none;}
+footer{margin-top:3rem;padding-top:1.5rem;border-top:1px solid #253649;font-size:0.72rem;color:#8fa6c7;text-align:center;font-family:monospace;line-height:2;}
+</style>
+</head>
+<body>
+<a class="back" href="https://poetic-codes.pages.dev/">← The Commonplace</a>
+<article>
+<h1>History of Algorithms – From Ancient Times to AI</h1>
+<div class="meta">Glenn Junsay Pansensoy · Programming · December 4, 2026</div>
+<p>Algorithms are the invisible engines of civilisation. Long before electronic computers existed, people wrote precise recipes for calculation, measurement, and decision-making. This essay traces that lineage—from the oldest surviving method in Euclid’s <em>Elements</em> to the attention mechanisms that power large language models and the quantum algorithms that threaten classical cryptography.</p>
+
+<h2>Ancient Foundations</h2>
+
+<p>Around 300 BCE, Euclid recorded a procedure for finding the greatest common divisor of two integers. The method is still taught today and remains useful in modern cryptography. Roughly sixty years later, Eratosthenes described a simple sieve that marks multiples of each successive integer, yielding all primes up to a chosen limit. Both procedures are elegant, finite, and deterministic—the essential qualities of an algorithm.</p>
+<p>Even earlier, Babylonian mathematicians used iterative techniques to approximate square roots, methods that later reappear as the Newton–Raphson iteration. These early recipes show that algorithmic thinking is far older than the machines that now execute it.</p>
+<pre><code># Euclid’s algorithm
+def gcd(a, b):
+    while b != 0:
+        a, b = b, a % b
+    return a
+</code></pre>
+
+<pre><code># Sieve of Eratosthenes
+def sieve(n):
+    primes = [True] * (n + 1)
+    primes[0] = primes[1] = False
+    for i in range(2, int(n**0.5) + 1):
+        if primes[i]:
+            for j in range(i * i, n + 1, i):
+                primes[j] = False
+    return [i for i, p in enumerate(primes) if p]
+</code></pre>
+
+<h2>The Name Itself: Al-Khwarizmi and the Medieval Period</h2>
+
+<p>In the ninth century the Persian mathematician Muḥammad ibn Mūsā al-Khwārizmī wrote treatises that introduced the Hindu–Arabic numeral system and systematic methods for solving linear and quadratic equations. When his works reached Europe, his name was Latinised as “Algoritmi.” The word “algorithm” is a direct descendant of that Latin form.</p>
+<p>Fibonacci’s <em>Liber Abaci</em> (1202) carried the new numerals into European commerce and described the sequence that now bears his name. The recursive definition of the Fibonacci numbers later became a classic example both of elegant mathematics and of the cost of naïve recursion.</p>
+
+<h2>The Mechanical Age and the Birth of Computer Science</h2>
+
+<p>Charles Babbage’s Analytical Engine (designed in the 1830s) was the first machine conceived to execute general algorithms stored on punched cards. Ada Lovelace recognised that the machine could manipulate symbols as well as numbers and wrote what is widely regarded as the first algorithm intended for a computer.</p><div class="ad-slot" style="margin:1.6rem 0;text-align:center;"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6428799122405621" data-ad-slot="9585168014" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
+<p>In the twentieth century the picture sharpened. Alan Turing formalised the notion of computation itself. John von Neumann described the merge-sort procedure in 1945—one of the earliest divide-and-conquer sorting algorithms with O(n log n) guarantees. Dijkstra’s shortest-path algorithm (1956) and Hoare’s quicksort (1959) became foundational tools. Public-key cryptography arrived with RSA in 1977, resting on the computational difficulty of factoring large integers.</p>
+<pre><code># Conceptual merge sort
+def merge_sort(arr):
+    if len(arr) &lt;= 1:
+        return arr
+    mid = len(arr) // 2
+    left = merge_sort(arr[:mid])
+    right = merge_sort(arr[mid:])
+    return merge(left, right)
+</code></pre>
+
+<h2>Design Paradigms That Endured</h2>
+
+<ul>
+<li><strong>Divide and conquer</strong> — break a problem into independent subproblems, solve them, and combine the results (merge sort, quicksort, binary search).</li>
+<li><strong>Dynamic programming</strong> — solve overlapping subproblems once and store the answers (knapsack, longest common subsequence, matrix-chain ordering).</li>
+<li><strong>Greedy choice</strong> — commit to the locally optimal decision at each step (Dijkstra, Huffman coding, activity selection).</li>
+<li><strong>Backtracking</strong> — explore possibilities systematically and retract when a partial solution fails (N-Queens, Sudoku, constraint satisfaction).</li>
+<li><strong>Randomised and approximate methods</strong> — accept probabilistic guarantees when exact solutions are intractable (simulated annealing, Monte Carlo algorithms, modern randomised linear algebra).</li>
+</ul>
+
+<h2>The Machine-Learning Turn</h2>
+
+<p>Backpropagation, popularised in the mid-1980s, made multilayer neural networks trainable. The 2012 success of AlexNet on ImageNet demonstrated that deep convolutional networks, trained with gradient descent on GPUs, could dominate visual recognition. In 2017 the Transformer architecture (“Attention Is All You Need”) replaced recurrence with self-attention and became the backbone of large language models. Reinforcement learning combined with deep networks produced AlphaGo and later AlphaFold, which solved the long-standing protein-folding problem.</p>
+<p>These systems are still algorithms—sequences of arithmetic, comparison, and data-movement operations—but they are algorithms whose parameters are learned from data rather than written by hand.</p>
+
+<h2>Quantum Algorithms and the Horizon</h2>
+
+<p>Shor’s algorithm (1994) factors integers in polynomial time on a sufficiently large quantum computer, threatening RSA and related cryptosystems. Grover’s algorithm offers a quadratic speedup for unstructured search. Practical quantum advantage remains limited, yet the theoretical results already reshape how we think about computational hardness.</p>
+
+<h2>Algorithms in Daily Life</h2>
+
+<p>Navigation apps rely on shortest-path algorithms refined for real-time traffic. Recommendation systems rank content with collaborative filtering and deep models. Public-key and symmetric cryptography protect almost every online transaction. Spam filters, face recognition, and search ranking are all algorithmic. The same intellectual tools that once computed planetary orbits now decide which posts appear in a feed and which route a delivery van takes.</p>
+
+<h2>A Compact Timeline</h2>
+
+<table>
+<thead>
+<tr><th>Algorithm / Idea</th><th>Approximate Date</th><th>Domain</th><th>Lasting Impact</th></tr>
+</thead>
+<tbody>
+<tr><td>Euclid’s algorithm</td><td>~300 BCE</td><td>Number theory</td><td>GCD, cryptography</td></tr>
+<tr><td>Sieve of Eratosthenes</td><td>~240 BCE</td><td>Number theory</td><td>Prime generation</td></tr>
+<tr><td>Al-Khwārizmī’s methods</td><td>~825 CE</td><td>Algebra</td><td>Systematic equation solving; the word “algorithm”</td></tr>
+<tr><td>Newton–Raphson</td><td>~1669</td><td>Numerical analysis</td><td>Root finding</td></tr>
+<tr><td>Eulerian paths</td><td>1736</td><td>Graph theory</td><td>Foundations of graph algorithms</td></tr>
+<tr><td>Merge sort</td><td>1945</td><td>Sorting</td><td>Divide-and-conquer template</td></tr>
+<tr><td>Dijkstra’s algorithm</td><td>1956</td><td>Graphs</td><td>Shortest paths, routing</td></tr>
+<tr><td>Quicksort</td><td>1959</td><td>Sorting</td><td>Practical high-performance sorting</td></tr>
+<tr><td>RSA</td><td>1977</td><td>Cryptography</td><td>Public-key encryption</td></tr>
+<tr><td>Backpropagation (widespread)</td><td>1986</td><td>Machine learning</td><td>Trainable deep networks</td></tr>
+<tr><td>PageRank</td><td>1998</td><td>Web</td><td>Search ranking</td></tr>
+<tr><td>Transformer / attention</td><td>2017</td><td>NLP / AI</td><td>Modern large language models</td></tr>
+<tr><td>Shor’s algorithm</td><td>1994</td><td>Quantum</td><td>Polynomial-time factoring</td></tr>
+<tr><td>AlphaFold</td><td>2020</td><td>Biology</td><td>Protein structure prediction</td></tr>
+</tbody>
+</table>
+
+<h2>Closing</h2>
+
+<p>An algorithm is simply a finite, unambiguous sequence of steps that transforms input into output. The concept is older than writing and younger than the latest research paper. What has changed is scale, speed, and the depth of the problems we dare to formalise. The history of algorithms is therefore also a history of the problems humanity has chosen to make precise—and of the machines we built to carry out the work.</p>
+<p>The next chapters will be written in quantum circuits, neuromorphic hardware, and learning systems whose internal representations we still only partially understand. The underlying idea, however, remains the one Euclid already possessed: a clear method, carefully followed, can turn difficulty into knowledge.</p><div class="ad-slot" style="margin:1.6rem 0;text-align:center;"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6428799122405621" data-ad-slot="1982565389" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
+</article>
+<div style="margin:2rem 0 0;"><a style="display:inline-block;margin:0 .5rem .5rem 0;padding:.55rem 1.1rem;border-radius:999px;font:.8rem monospace;text-decoration:none;border:1px solid #c4302b;color:#ff8a85;" href="https://www.youtube.com/@PoeticBytes?sub_confirmation=1" target="_blank" rel="noopener">Subscribe @PoeticBytes</a></div>
+<div style="margin:2.5rem 0 1rem;"><div style="font:.7rem monospace;color:#667fa3;margin-bottom:.6rem;">SHARE THIS ESSAY</div><a style="display:inline-block;margin:0 .4rem .5rem 0;padding:.45rem .9rem;border:1px solid #253649;border-radius:999px;font:.75rem monospace;color:#74b9e8;text-decoration:none;background:none;cursor:pointer;" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpoetic-codes.pages.dev%2Farticles%2Fhistory-of-algorithms-from-ancient-times-to-ai.html" target="_blank" rel="noopener">Facebook</a><a style="display:inline-block;margin:0 .4rem .5rem 0;padding:.45rem .9rem;border:1px solid #253649;border-radius:999px;font:.75rem monospace;color:#74b9e8;text-decoration:none;background:none;cursor:pointer;" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fpoetic-codes.pages.dev%2Farticles%2Fhistory-of-algorithms-from-ancient-times-to-ai.html&text=History%20of%20Algorithms%20%E2%80%93%20From%20Ancient%20Times%20to%20AI" target="_blank" rel="noopener">X</a><a style="display:inline-block;margin:0 .4rem .5rem 0;padding:.45rem .9rem;border:1px solid #253649;border-radius:999px;font:.75rem monospace;color:#74b9e8;text-decoration:none;background:none;cursor:pointer;" href="https://wa.me/?text=History%20of%20Algorithms%20%E2%80%93%20From%20Ancient%20Times%20to%20AI%20https%3A%2F%2Fpoetic-codes.pages.dev%2Farticles%2Fhistory-of-algorithms-from-ancient-times-to-ai.html" target="_blank" rel="noopener">WhatsApp</a><a style="display:inline-block;margin:0 .4rem .5rem 0;padding:.45rem .9rem;border:1px solid #253649;border-radius:999px;font:.75rem monospace;color:#74b9e8;text-decoration:none;background:none;cursor:pointer;" href="https://t.me/share/url?url=https%3A%2F%2Fpoetic-codes.pages.dev%2Farticles%2Fhistory-of-algorithms-from-ancient-times-to-ai.html&text=History%20of%20Algorithms%20%E2%80%93%20From%20Ancient%20Times%20to%20AI" target="_blank" rel="noopener">Telegram</a><button style="display:inline-block;margin:0 .4rem .5rem 0;padding:.45rem .9rem;border:1px solid #253649;border-radius:999px;font:.75rem monospace;color:#74b9e8;text-decoration:none;background:none;cursor:pointer;" onclick="(navigator.share?navigator.share({title:document.title,url:location.href}):navigator.clipboard.writeText(location.href).then(function(){alert('Link copied')}))">Share / copy link</button></div>
+<nav style="margin:2rem 0;padding-top:1.2rem;border-top:1px solid #253649;"><div style="font:.7rem monospace;color:#667fa3;margin-bottom:.6rem;">KEEP READING</div><ul style="padding-left:1.1rem;"><li style="margin-bottom:.5rem;"><a href="https://current-situation.vercel.app/articles/how-to-run-python-on-your-android-phone.html">How to Run Python on Your Android Phone</a></li><li style="margin-bottom:.5rem;"><a href="https://current-situation.vercel.app/articles/the-history-of-inflation-from-ancient-rome-to-modern-economy.html">The History of Inflation: From Ancient Rome to Modern Economy</a></li><li style="margin-bottom:.5rem;"><a href="https://current-situation.vercel.app/articles/heavy-taxes-and-inflation-in-the-philippines-how-everyday-taxes-make-the-poor-poorer.html">Heavy Taxes and Inflation in the Philippines: How Everyday Taxes Make the Poor Poorer</a></li><li style="margin-bottom:.5rem;"><a href="https://current-situation.vercel.app/articles/capitalism-vs-socialism-how-the-nordic-model-offers-a-fairer-economy-for-young-people.html">Capitalism vs Socialism: How the Nordic Model Offers a Fairer Economy for Young People</a></li><li style="margin-bottom:.5rem;"><a href="https://current-situation.vercel.app/articles/if-ai-can-predict-our-choices-are-we-still-free-ai-ethics-autonomy.html">If AI Can Predict Our Choices, Are We Still Free? | AI Ethics &amp; Autonomy</a></li></ul></nav>
+<footer>
+<a href="https://poetic-bytes.blogspot.com/2026/04/about_01131455884.html" target="_blank" rel="noopener">About</a> |
+<a href="https://poetic-bytes.blogspot.com/2026/04/privacy-policy_01328570854.html" target="_blank" rel="noopener">Privacy</a> |
+<a href="https://poetic-bytes.blogspot.com/2026/04/terms-of-service_01797605838.html" target="_blank" rel="noopener">Terms</a> |
+<a href="https://poetic-bytes.blogspot.com/2026/04/cookie-policy.html" target="_blank" rel="noopener">Cookies</a><br>
+<a href="https://x.com/PoeticGlenn" target="_blank" rel="noopener me">X @PoeticGlenn</a> |
+<a href="https://www.youtube.com/@PoeticBytes?sub_confirmation=1" target="_blank" rel="noopener me">YouTube @PoeticBytes</a> |
+<a href="https://poetic-codes.pages.dev/">poetic-codes.pages.dev</a><br>
+&copy; 2026 Glenn Junsay Pansensoy
+</footer>
+</body>
+</html>
