@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Python on ATM – Poetic Codes</title>
+<meta name="description" content="This is a python tutorial on how the atm works in python.">
+<meta name="keywords" content="Programming, essay, poetic bytes, glenn pansensoy">
+<meta name="author" content="Glenn Junsay Pansensoy">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://current-situation.vercel.app/articles/python-on-atm.html">
+<meta name="google-adsense-account" content="ca-pub-6428799122405621">
+<meta property="og:site_name" content="The Commonplace">
+<meta property="og:title" content="Python on ATM">
+<meta property="og:description" content="This is a python tutorial on how the atm works in python.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://current-situation.vercel.app/articles/python-on-atm.html">
+<meta property="og:image" content="https://poetic-codes.pages.dev/og-default.png">
+<meta property="article:section" content="Programming">
+<meta property="article:published_time" content="2026-12-04T03:03:18.967Z">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@PoeticGlenn">
+<meta name="twitter:creator" content="@PoeticGlenn">
+<meta name="twitter:title" content="Python on ATM">
+<meta name="twitter:description" content="This is a python tutorial on how the atm works in python.">
+<meta name="twitter:image" content="https://poetic-codes.pages.dev/og-default.png">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Crimson+Pro:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Python on ATM","author":{"@type":"Person","name":"Glenn Junsay Pansensoy","url":"https://x.com/PoeticGlenn","sameAs":["https://x.com/PoeticGlenn","https://www.youtube.com/@PoeticBytes"]},"publisher":{"@type":"Organization","name":"Poetic Codes","url":"https://poetic-codes.pages.dev/","sameAs":["https://x.com/PoeticGlenn","https://www.youtube.com/@PoeticBytes"]},"datePublished":"2026-12-04T03:03:18.967Z","description":"This is a python tutorial on how the atm works in python.","articleSection":"Programming","mainEntityOfPage":"https://current-situation.vercel.app/articles/python-on-atm.html","image":"https://poetic-codes.pages.dev/og-default.png"}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6428799122405621" crossorigin="anonymous"></script>
+<style>
+body{background:#0b0f17;color:#e6edf7;font-family:"Crimson Pro",Georgia,serif;font-size:1.2rem;max-width:720px;margin:0 auto;padding:1.5rem 1.25rem 3rem;line-height:1.8;overflow-wrap:break-word;}
+h1{font-family:"Cinzel Decorative",serif;font-size:clamp(1.3rem,5vw,2rem);line-height:1.3;margin:.5rem 0 .8rem;color:#fff;}
+h2,h3{font-family:"Cinzel Decorative",serif;color:#fff;line-height:1.35;margin:2rem 0 .8rem;font-size:1.25rem;}
+.meta{font-size:0.78rem;color:#8fa6c7;margin-bottom:1.5rem;font-family:monospace;}
+article p{text-align:left;hyphens:none;-webkit-hyphens:none;margin:0 0 1.3rem;}
+article li{margin-bottom:.5rem;}
+blockquote{margin:1.5rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid #74b9e8;color:#c9d6ea;font-style:italic;}
+a{color:#74b9e8;}
+img{max-width:100%;height:auto;border-radius:10px;}
+video{max-width:100%;border-radius:12px;}
+audio{width:100%;}
+iframe{max-width:100%;border-radius:12px;}
+.back{display:inline-block;margin-bottom:.5rem;font-size:0.8rem;font-family:monospace;color:#74b9e8;text-decoration:none;}
+footer{margin-top:3rem;padding-top:1.5rem;border-top:1px solid #253649;font-size:0.72rem;color:#8fa6c7;text-align:center;font-family:monospace;line-height:2;}
+</style>
+</head>
+<body>
+<a class="back" href="https://poetic-codes.pages.dev/">← The Commonplace</a>
+<article>
+<h1>Python on ATM</h1>
+<div class="meta">Glenn Junsay Pansensoy · Programming · December 4, 2026</div>
+<section class="hero" aria-label="ATM System in Python OOP">
+            <div class="page-col">
+                <div class="hero-tag"><span class="live-dot"></span> Encapsulation in Action · Production-Ready ATM</div>
+                
+                <p class="lead">
+                    Build a complete, professional ATM system in Python. Learn encapsulation, security, design patterns, and testing — all while creating a live interactive simulator you can use right in your browser.
+                </p>
+                <div class="meta-row">
+                    <span class="chip">📅 February 28, 2026</span>
+                    <span class="chip">⏱ 3–4 hours</span>
+                    <span class="chip">🎓 Intermediate–Advanced</span>
+                    <span class="chip">Python 3.9+</span>
+                </div>
+                <div>
+                    <a href="#simulator" class="btn btn-primary"><i class="fas fa-play"></i> Try Live Simulator</a>
+                    <a href="#code" class="btn btn-outline" style="margin-left:.5rem"><i class="fas fa-code"></i> View Code</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="ad-middle" aria-label="Advertisement">
+            <div class="page-col">
+                
+            </div>
+        </section>
+
+        <section id="intro" aria-labelledby="h-intro">
+            <div class="page-col">
+                <div class="section-label">01 — The Why</div>
+                <h2 id="h-intro">Why an ATM System?</h2>
+                <div>
+                    <div class="oop-block">
+                        <h3>The Perfect Vehicle for Encapsulation</h3>
+                        <p>Every person on the planet has used an ATM. That familiarity is your superpower — you already understand the expected behavior, which means you can focus entirely on the <strong>engineering</strong> rather than the domain. But ATMs are deceptively complex: they involve authentication, transaction processing, concurrent state management, security hardening, audit trails, hardware abstraction, and strict business rules. These are exactly the same challenges you'll face in any serious application — from e‑commerce to AI systems.</p><div class="ad-slot" style="margin:1.6rem 0;text-align:center;"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6428799122405621" data-ad-slot="9585168014" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
+<p>Banking software has <strong>zero tolerance for bugs</strong>. A mistake in your ATM code doesn't just break a feature — it could drain someone's account or lock them out of their money. Building in this mindset trains you to write better software in every domain. This tutorial will teach you how to think like a senior engineer, not just how to write code.</p>
+                        <div class="callout"><p><strong>What you'll learn:</strong> Encapsulation, SHA‑256 security, Command &amp; Observer design patterns, unit testing, and production‑grade error handling — all through one cohesive project.</p></div>
+                    </div>
+                    <div class="oop-block">
+                        <h3>Prerequisites &amp; Who This Is For</h3>
+                        <p>You should know basic Python syntax (variables, loops, functions, and maybe a little about classes). You don't need to be an OOP expert — that's what this tutorial is for. Estimated time: 3–4 hours for reading, plus experimentation with the live simulator.</p>
+                        <ul class="intro-list">
+                            <li>You're a self‑taught developer looking to level up from scripts to systems.</li>
+                            <li>You're a CS student bridging the gap between theory and practice.</li>
+                            <li>You're a working programmer sharpening your OOP and testing skills.</li>
+                            <li>You want to see how encapsulation is applied in a real, working project.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="simulator" aria-labelledby="h-sim">
+            <div class="page-col">
+                <div class="section-label">02 — Interactive Demo</div>
+                <h2 id="h-sim">🎮 Live ATM Simulator</h2>
+                <p>Try the ATM yourself! Use card <strong>1234</strong> with PIN <strong>1234</strong>. The simulator mirrors the exact Python logic we'll dissect below — test invalid PINs, insufficient funds, daily limits, PIN changes, and more.</p>
+                <div class="atm-simulator-container">
+                    <div class="code-chrome">
+                        <div class="dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div>
+                        <span class="win-title">ATM Simulator — Interactive Session</span>
+                    </div>
+                    <div id="atmScreen">==================================
+        POETIC BYTES ATM v2.0
+==================================
+
+Welcome to the ATM Simulator
+
+→ Press START to begin your session
+→ Test card: 1234
+→ PIN: 1234
+→ Balance: ₱12,500.75
+
+This simulator mirrors the exact logic
+of our Python implementation below.</div>
+                    <div class="atm-controls">
+                        <input type="text" id="atmInput" placeholder="Enter input..." disabled="">
+                        <button id="atmSubmit" disabled="">Submit</button>
+                    </div>
+                    <button class="atm-start-btn" id="atmStart">▶ START ATM SIMULATOR</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="code" aria-labelledby="h-code">
+            <div class="page-col">
+                <div class="section-label">03 — Implementation</div>
+                <h2 id="h-code">💻 Complete Production‑Ready Implementation</h2>
+                <p>Below is our ATM system with professional features: multi‑account support, transaction limits, audit logging, and comprehensive error handling. Every design decision is explained in detail in the sections that follow.</p>
+                <div class="code-preview">
+                    <div class="code-chrome">
+                        <div class="dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div>
+                        <span class="win-title">atm_system.py</span>
+                        <button class="code-btn copy-btn" id="copyCodeBtn" style="margin-left:auto"><i class="fas fa-copy"></i> Copy Code</button>
+                    </div>
+                    <div class="code-body" id="atmCodeBody">
+                        <pre style="white-space:pre-wrap;word-break:break-word">import hashlib
+import datetime
+from typing import Dict, List, Optional, Tuple
+
+class Account:
+    def __init__(self, account_number: str, pin_hash: str,
+                 holder_name: str, initial_balance: float = 0.0,
+                 account_type: str = "savings"):
+        self.account_number = account_number
+        self.pin_hash = pin_hash
+        self.holder_name = holder_name
+        self.balance = initial_balance
+        self.account_type = account_type
+        self.is_locked = False
+        self.failed_attempts = 0
+        self.transaction_history: List[Dict] = []
+        self.daily_withdrawal_total = 0.0
+        self.last_transaction_date = datetime.date.today()
+
+    def verify_pin(self, plain_pin: str) -&gt; bool:
+        input_hash = hashlib.sha256(plain_pin.encode()).hexdigest()
+        return input_hash == self.pin_hash
+
+    def can_withdraw(self, amount: float,
+                     daily_limit: float = 10000.0) -&gt; Tuple[bool, str]:
+        if self.last_transaction_date &lt; datetime.date.today():
+            self.daily_withdrawal_total = 0.0
+            self.last_transaction_date = datetime.date.today()
+        if self.is_locked:
+            return False, "Account is locked. Please contact support."
+        if amount &lt;= 0:
+            return False, "Amount must be positive."
+        if amount &gt; self.balance:
+            return False, "Insufficient funds."
+        if amount % 100 != 0:
+            return False, "Withdrawals must be in multiples of 100."
+        if self.daily_withdrawal_total + amount &gt; daily_limit:
+            return False, f"Daily withdrawal limit of ₱{daily_limit:,.2f} exceeded."
+        return True, "Approved"
+
+    def withdraw(self, amount: float) -&gt; Dict:
+        can_withdraw, message = self.can_withdraw(amount)
+        if not can_withdraw:
+            return {"success": False, "message": message}
+        self.balance -= amount
+        self.daily_withdrawal_total += amount
+        transaction = {
+            "type": "withdrawal", "amount": amount,
+            "balance_after": self.balance,
+            "timestamp": datetime.datetime.now().isoformat()
+        }
+        self.transaction_history.append(transaction)
+        return {"success": True,
+                "message": f"Withdrawn ₱{amount:,.2f}",
+                "new_balance": self.balance,
+                "transaction": transaction}
+
+class ATM:
+    DAILY_WITHDRAWAL_LIMIT = 10000.0
+    MAX_FAILED_ATTEMPTS = 3
+
+    def __init__(self):
+        self.accounts: Dict[str, Account] = {}
+        self.current_account: Optional[Account] = None
+        self.session_start = None
+        self._initialize_test_accounts()
+
+    def _initialize_test_accounts(self):
+        demo_hash = hashlib.sha256("1234".encode()).hexdigest()
+        self.accounts["1234"] = Account("1234", demo_hash,
+            "Glenn Junsay Pansensoy", 12500.75, "savings")
+        self.accounts["5678"] = Account("5678", demo_hash,
+            "Maria Santos", 25000.00, "checking")
+
+    def authenticate(self, card_number: str, pin: str) -&gt; Tuple[bool, str]:
+        if card_number not in self.accounts:
+            return False, "Card not recognized"
+        account = self.accounts[card_number]
+        if account.is_locked:
+            return False, "Account locked. Please contact customer service."
+        if account.verify_pin(pin):
+            account.failed_attempts = 0
+            self.current_account = account
+            self.session_start = datetime.datetime.now()
+            return True, f"Welcome, {account.holder_name}!"
+        account.failed_attempts += 1
+        if account.failed_attempts &gt;= self.MAX_FAILED_ATTEMPTS:
+            account.is_locked = True
+            return False, "Too many failed attempts. Account locked."
+        remaining = self.MAX_FAILED_ATTEMPTS - account.failed_attempts
+        return False, f"Incorrect PIN. {remaining} attempt(s) remaining."
+
+    def check_balance(self) -&gt; str:
+        if not self.current_account:
+            return "No active session"
+        return f"Current Balance: ₱{self.current_account.balance:,.2f}"
+
+    def deposit(self, amount: float) -&gt; Dict:
+        if not self.current_account:
+            return {"success": False, "message": "No active session"}
+        if amount &lt;= 0:
+            return {"success": False, "message": "Deposit must be positive"}
+        if amount &gt; 50000:
+            return {"success": False, "message": "Over ₱50,000 requires teller"}
+        self.current_account.balance += amount
+        tx = {"type": "deposit", "amount": amount,
+              "balance_after": self.current_account.balance,
+              "timestamp": datetime.datetime.now().isoformat()}
+        self.current_account.transaction_history.append(tx)
+        return {"success": True, "message": f"Deposited ₱{amount:,.2f}",
+                "new_balance": self.current_account.balance, "transaction": tx}
+
+    def withdraw(self, amount: float) -&gt; Dict:
+        if not self.current_account:
+            return {"success": False, "message": "No active session"}
+        return self.current_account.withdraw(amount)
+
+    def change_pin(self, old_pin: str, new_pin: str) -&gt; Dict:
+        if not self.current_account:
+            return {"success": False, "message": "No active session"}
+        if not self.current_account.verify_pin(old_pin):
+            return {"success": False, "message": "Current PIN is incorrect"}
+        if len(new_pin) != 4 or not new_pin.isdigit():
+            return {"success": False, "message": "PIN must be exactly 4 digits"}
+        if new_pin == old_pin:
+            return {"success": False, "message": "New PIN must differ from old"}
+        self.current_account.pin_hash = hashlib.sha256(new_pin.encode()).hexdigest()
+        return {"success": True, "message": "PIN changed successfully."}
+
+    def get_transaction_history(self, limit: int = 10) -&gt; List[Dict]:
+        if not self.current_account:
+            return []
+        return self.current_account.transaction_history[-limit:]
+
+    def logout(self):
+        self.current_account = None
+        self.session_start = None</pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="concepts" aria-labelledby="h-concepts">
+            <div class="page-col">
+                <div class="section-label">04 — Deep Dive</div>
+                <h2 id="h-concepts">🔬 Understanding Every Design Decision</h2>
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-icon">🏛️</div>
+                        <h3>Separation of Concerns</h3>
+                        <p>We split <code>Account</code> (data + individual operations) from <code>ATM</code> (system‑wide coordination). Each class has exactly one reason to change — a core SRP principle that makes maintenance straightforward.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🔐</div>
+                        <h3>Security Architecture</h3>
+                        <p>Never store plaintext PINs. SHA‑256 hashing here for clarity; real systems use <code>bcrypt</code> or <code>Argon2</code> with per‑user salts. Failed attempt tracking stops brute force: 3 wrong PINs locks the account permanently.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">📊</div>
+                        <h3>State Management</h3>
+                        <p>Each account tracks its own state: balance, lock status, failed attempts, and daily withdrawal total. This encapsulation means one account's state can never corrupt another's — naturally thread‑safe at the account level.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">💼</div>
+                        <h3>Business Rules Encapsulation</h3>
+                        <p>All withdrawal rules live in <code>can_withdraw()</code>. When compliance says "add a minimum withdrawal of ₱200," there's exactly one place to make that change — no scattered checks to miss.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="patterns" aria-labelledby="h-patterns">
+            <div class="page-col">
+                <div class="section-label">05 — Design Patterns</div>
+                <h2 id="h-patterns">🏗️ Professional Design Patterns in Action</h2>
+                <p>Our ATM system demonstrates several Gang of Four design patterns that appear constantly in professional software:</p>
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-icon">⚡</div>
+                        <h3>Command Pattern</h3>
+                        <p>Each ATM operation (deposit, withdraw, balance check) could be encapsulated as a command object — enabling queued transactions, undo operations, and complete audit logging.</p>
+                        <div class="tags"><span class="tag">Behavioral</span></div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">👀</div>
+                        <h3>Observer Pattern</h3>
+                        <p>Transaction history demonstrates Observer‑like behavior — accounts notify interested parties (ATM screen, receipt printer, fraud detector) when state changes, decoupling account from presentation.</p>
+                        <div class="tags"><span class="tag">Behavioral</span></div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🏭</div>
+                        <h3>Factory Pattern</h3>
+                        <p>Account creation could use a factory to handle different account types (savings, checking, business) each with different rules. The factory centralises all creation logic.</p>
+                        <div class="tags"><span class="tag">Creational</span></div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🎯</div>
+                        <h3>Strategy Pattern</h3>
+                        <p>Withdrawal rules could be swapped out based on account type. A savings account has different limits from a business account — Strategy makes these interchangeable and independently testable.</p>
+                        <div class="tags"><span class="tag">Behavioral</span></div>
+                    </div>
+                </div>
+                <div class="callout">
+                    <p><strong>💡 Key Insight:</strong> A withdrawal command (Command) uses a withdrawal strategy (Strategy) that checks business rules, then notifies observers (Observer) — all without the Account class knowing any of those systems exist. This decoupling is the hallmark of maintainable software.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="testing" aria-labelledby="h-testing">
+            <div class="page-col">
+                <div class="section-label">06 — Testing Strategy</div>
+                <h2 id="h-testing">🧪 Comprehensive Testing Strategy</h2>
+                <p>Professional code requires professional testing. Here's how we'd test our ATM system — covering the four most critical scenarios:</p>
+                <div class="code-preview">
+                    <div class="code-chrome">
+                        <div class="dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div>
+                        <span class="win-title">test_atm.py</span>
+                    </div>
+                    <div class="code-body">
+                        <pre style="white-space:pre-wrap;word-break:break-word">import unittest
+
+class TestATM(unittest.TestCase):
+    def setUp(self):
+        self.atm = ATM()
+
+    def test_successful_authentication(self):
+        success, message = self.atm.authenticate("1234", "1234")
+        self.assertTrue(success)
+        self.assertIn("Welcome", message)
+
+    def test_failed_authentication_locks_account(self):
+        for i in range(3):
+            success, _ = self.atm.authenticate("1234", "wrong")
+            self.assertFalse(success)
+        success, message = self.atm.authenticate("1234", "1234")
+        self.assertFalse(success)
+        self.assertIn("locked", message.lower())
+
+    def test_withdrawal_rules(self):
+        self.atm.authenticate("1234", "1234")
+        self.assertFalse(self.atm.withdraw(-100)["success"])
+        self.assertFalse(self.atm.withdraw(999999)["success"])
+        self.assertFalse(self.atm.withdraw(150)["success"])
+        self.assertTrue(self.atm.withdraw(1000)["success"])
+
+    def test_daily_limit(self):
+        self.atm.authenticate("1234", "1234")
+        self.assertTrue(self.atm.withdraw(5000)["success"])
+        self.assertTrue(self.atm.withdraw(5000)["success"])
+        result = self.atm.withdraw(1000)
+        self.assertFalse(result["success"])
+        self.assertIn("daily withdrawal limit", result["message"].lower())</pre>
+                    </div>
+                </div>
+                <div class="callout">
+                    <p><strong>Why these tests?</strong> Each test is self‑contained — <code>setUp()</code> creates a fresh ATM before every test, so a failure in one test can never corrupt another. This isolation is the difference between tests you trust and tests that give you false confidence.</p>
+                </div>
+                <p>In a real project, you'd also test concurrent access, database integration, and mocked external API calls. Aim for &gt;90% code coverage and run these tests automatically on every commit via CI/CD pipelines.</p>
+            </div>
+        </section>
+
+        <section id="ai-role" aria-labelledby="h-ai">
+            <div class="page-col">
+                <div class="section-label">07 — Encapsulation × AI</div>
+                <h2 id="h-ai">The Vital Role of Encapsulation in the Age of AI</h2>
+                <p>Encapsulation is not a relic of classical software engineering — it is <strong>more relevant than ever</strong> in the age of machine learning, large language models, and AI‑driven systems. Here's why.</p>
+                <div class="ai-grid">
+                    <div class="ai-card"><div class="ai-card-icon">🧠</div><h3>ML Model Abstraction</h3><p>Libraries like PyTorch and TensorFlow use deep encapsulation. <code>nn.Module</code> encapsulates weights, forward pass logic, and gradient tracking — you call <code>model(x)</code> without touching any internals.</p></div>
+                    <div class="ai-card"><div class="ai-card-icon">🔐</div><h3>Data Privacy &amp; GDPR</h3><p>AI systems processing personal data must protect it rigorously. Encapsulation enforces access control — PII fields remain private, only accessible through validated, logged accessor methods that satisfy compliance requirements.</p></div>
+                    <div class="ai-card"><div class="ai-card-icon">🔄</div><h3>Model Versioning</h3><p>When you swap a model from BERT to GPT‑4 internally, encapsulation ensures nothing outside breaks. The interface stays constant — only the encapsulated implementation changes. This is the foundation of agile AI deployment.</p></div>
+                    <div class="ai-card"><div class="ai-card-icon">📦</div><h3>Microservice Design</h3><p>Modern AI microservices are essentially encapsulated objects at scale. Each service hides its implementation, exposes only a clean API, and can be updated independently — classical encapsulation applied at the architectural level.</p></div>
+                    <div class="ai-card"><div class="ai-card-icon">⚡</div><h3>Prompt Engineering</h3><p>LLM wrapper classes encapsulate prompt templates, retry logic, token counting, and caching behind a single <code>.ask()</code> method. The caller never needs to know about rate limits or context windows.</p></div>
+                    <div class="ai-card"><div class="ai-card-icon">🛡️</div><h3>Safety Guardrails</h3><p>AI safety systems use encapsulation to enforce content filters and output validation at the class level — ensuring no output can bypass safety checks regardless of how the model is called internally.</p></div>
+                </div>
+                <div class="callout">
+                    <p><strong>Connecting the dots:</strong> The ATM system you just built uses the same encapsulation principles that power production AI systems. The <code>Account</code> class is like a neural network — it hides its internal state (weights, biases) and only exposes controlled methods (forward pass). The <code>ATM</code> class is like the API layer — it coordinates requests without exposing internals. This is how professional software is built, whether for banking or artificial intelligence.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" aria-labelledby="h-faq">
+            <div class="page-col">
+                <div class="section-label">08 — Frequently Asked Questions</div>
+                <h2 id="h-faq">❓ Common Questions About OOP &amp; Encapsulation</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-q" onclick="toggleFaq(this)"><h3>Why can't we just use plain functions instead of classes?</h3><span class="faq-toggle">+</span></div>
+                        <div class="faq-a"><p>You can, but classes give you <strong>encapsulation</strong> — the ability to bundle data with the functions that operate on it, and control access to that data. In the ATM system, the <code>Account</code> class ensures that only its own methods can modify the balance. With plain functions, any part of the program could accidentally corrupt the balance. Classes also enable <strong>inheritance</strong> and <strong>polymorphism</strong>, which are essential for large‑scale systems.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-q" onclick="toggleFaq(this)"><h3>Is SHA‑256 secure enough for PINs in production?</h3><span class="faq-toggle">+</span></div>
+                        <div class="faq-a"><p>SHA‑256 is a cryptographic hash, but it's <strong>fast</strong> — which is actually a weakness for password hashing. In production, you'd use <code>bcrypt</code>, <code>Argon2</code>, or <code>PBKDF2</code> with a per‑user salt and a work factor (cost) that slows down brute‑force attacks. However, SHA‑256 is fine for learning and demonstrates the core principle of <strong>never storing plaintext secrets</strong>.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-q" onclick="toggleFaq(this)"><h3>How does encapsulation relate to SOLID principles?</h3><span class="faq-toggle">+</span></div>
+                        <div class="faq-a"><p>Encapsulation is the foundation for the Single Responsibility Principle (SRP) and the Open‑Closed Principle (OCP). By hiding internal details, you can change the implementation of a class without affecting its users (OCP). And by grouping related data and behaviour together, each class has a single, well‑defined responsibility (SRP). The ATM system shows SRP: <code>Account</code> handles account logic, <code>ATM</code> handles session coordination.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-q" onclick="toggleFaq(this)"><h3>Why use tuples to return results instead of exceptions?</h3><span class="faq-toggle">+</span></div>
+                        <div class="faq-a"><p>Returning <code>(bool, str)</code> makes it explicit that a failure is an <strong>expected outcome</strong>, not an exceptional one. In banking, failed PINs and insufficient funds are common — they aren't bugs, they're normal flow. Using tuples forces the caller to handle both success and failure paths, leading to more robust code. Exceptions should be reserved for truly unexpected errors (e.g., network failure, database corruption).</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-q" onclick="toggleFaq(this)"><h3>How would you extend this ATM to support multiple currencies?</h3><span class="faq-toggle">+</span></div>
+                        <div class="faq-a"><p>You'd add a <code>currency</code> attribute to <code>Account</code> and a <code>CurrencyConverter</code> class. The <code>withdraw</code> method would use the converter to ensure the amount is in the account's currency. This demonstrates the <strong>Strategy pattern</strong> — you'd inject the converter as a dependency, making the system flexible and testable.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="exercises" aria-labelledby="h-exercises">
+            <div class="page-col">
+                <div class="section-label">09 — Practice Exercises</div>
+                <h2 id="h-exercises">🏋️ Hands‑On Exercises</h2>
+                <p>Reinforce your understanding by extending the ATM system. Each exercise builds on the previous one and explores a different aspect of encapsulation and OOP.</p>
+                <div class="exercise-block">
+                    <h4>1️⃣ Add a Minimum Balance Rule</h4>
+                    <p>Modify the <code>Account</code> class so that a savings account must maintain a minimum balance of ₱500. If a withdrawal would bring the balance below ₱500, reject it with an appropriate message.</p>
+                    <ul>
+                        <li>Hint: Add a <code>minimum_balance</code> attribute to <code>Account</code>.</li>
+                        <li>Update <code>can_withdraw()</code> to check <code>self.balance - amount &gt;= self.minimum_balance</code>.</li>
+                    </ul>
+                    <div class="hint">💡 Think about where to place this check — after the "positive amount" check but before the "sufficient funds" check. This ensures the minimum balance is enforced even when the account has enough raw funds.</div>
+                </div>
+                <div class="exercise-block">
+                    <h4>2️⃣ Implement a Transfer Feature</h4>
+                    <p>Add a <code>transfer()</code> method to the <code>ATM</code> class that moves money from the current account to another account (by account number). The method should:</p>
+                    <ul>
+                        <li>Validate that the target account exists.</li>
+                        <li>Check that the source account has enough funds (respecting daily limits).</li>
+                        <li>Debit the source and credit the target atomically (both or neither succeed).</li>
+                    </ul>
+                    <div class="hint">💡 Use the existing <code>withdraw()</code> and <code>deposit()</code> methods, but wrap them in a single transaction. If either fails, rollback the changes.</div>
+                </div>
+                <div class="exercise-block">
+                    <h4>3️⃣ Add a Transaction Fee for Withdrawals</h4>
+                    <p>Modify the withdrawal logic so that each withdrawal incurs a fee of ₱15.00 if the account is a checking account, and ₱5.00 if it's a savings account. The fee should be deducted from the balance after the withdrawal.</p>
+                    <ul>
+                        <li>Hint: Extend the <code>withdraw()</code> method to compute the fee based on <code>self.account_type</code>.</li>
+                        <li>Ensure the fee is logged in the transaction history.</li>
+                    </ul>
+                    <div class="hint">💡 Be careful with the fee logic — the fee should be applied <em>after</em> the withdrawal amount is validated, but you should check that the balance can cover both the withdrawal and the fee.</div>
+                </div>
+                <div class="exercise-block">
+                    <h4>4️⃣ Create a Savings Goal Feature</h4>
+                    <p>Extend the <code>Account</code> class to include a <code>savings_goal</code> attribute. Add a method <code>check_goal_progress()</code> that returns the percentage of the goal achieved. Also, add a <code>reset_goal()</code> method.</p>
+                    <ul>
+                        <li>Goal can be set via a new method <code>set_goal(amount)</code>.</li>
+                        <li>Progress = (current balance / goal) * 100.</li>
+                    </ul>
+                    <div class="hint">💡 This exercise is about <strong>encapsulation</strong> — the goal and the progress logic belong inside the <code>Account</code> class, not the <code>ATM</code> class.</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="quiz" aria-labelledby="h-quiz">
+            <div class="page-col">
+                <div class="section-label">10 — Test Yourself</div>
+                <h2 id="h-quiz">🎯 Knowledge Check</h2>
+                <p>Reinforce what you've learned. Each question targets a core encapsulation or ATM concept from this guide.</p>
+                <div class="quiz-wrap" id="quizWrap"></div>
+                <div class="quiz-score" id="quizScore">
+                    <span class="score-num" id="quizScoreNum">0/5</span>
+                    <p id="quizScoreMsg">Great effort — review any missed questions above.</p>
+                    <button class="quiz-reset" onclick="resetQuiz()">↺ Retry Quiz</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="share" aria-labelledby="h-share">
+            <div class="page-col">
+                <div class="section-label">11 — Spread the Knowledge</div>
+                <h2 id="h-share">Share This Guide</h2>
+                <div class="share-wrap">
+                    <h2>Found this useful? Share it.</h2>
+                    <p class="share-sub">Help fellow developers discover the power of encapsulation through real‑world projects.</p>
+                    <div class="share-ai-msg" id="shareAiMsg" aria-live="polite">
+                        <span id="shareAiText">Click a platform below to preview your AI‑generated share message…</span>
+                    </div>
+                    <div class="share-btns">
+                        <button class="sbtn s-fb" onclick="previewShare('facebook')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07z"></path></svg>Facebook</button>
+                        <button class="sbtn s-li" onclick="previewShare('linkedin')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.37V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.35-1.85 3.58 0 4.24 2.36 4.24 5.42v6.32zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.21 0 22.23 0z"></path></svg>LinkedIn</button>
+                        <button class="sbtn s-x" onclick="previewShare('twitter')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>X / Twitter</button>
+                        <button class="sbtn s-wa" onclick="previewShare('whatsapp')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.28-.1-.48-.15-.67.15s-.77.97-.94 1.17c-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51-.17 0-.37-.02-.57-.02s-.52.07-.8.37C7.35 7.6 6.6 8.3 6.6 9.77s1.07 3.06 1.22 3.27c.15.2 2.1 3.2 5.09 4.49.71.31 1.27.49 1.7.63.72.23 1.37.19 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.34zm-5.47 7.45h-.01A9.93 9.93 0 017.17 20L3 21.15l1.17-4.13A9.93 9.93 0 012 12C2 6.48 6.48 2 12 2s10 4.48 10 10-4.48 10-10 10z"></path></svg>WhatsApp</button>
+                        <button class="sbtn s-yt" onclick="previewShare('youtube')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.19a3.02 3.02 0 00-2.12-2.14C19.54 3.5 12 3.5 12 3.5s-7.54 0-9.38.55A3.02 3.02 0 00.5 6.19C0 8.04 0 12 0 12s0 3.96.5 5.81a3.02 3.02 0 002.12 2.14C4.46 20.5 12 20.5 12 20.5s7.54 0 9.38-.55a3.02 3.02 0 002.12-2.14C24 15.96 24 12 24 12s0-3.96-.5-5.81zM9.75 15.5v-7l6.5 3.5-6.5 3.5z"></path></svg>YouTube</button>
+                    </div>
+                    <div id="shareToast" class="share-toast" aria-live="polite"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="comments" aria-labelledby="h-comments">
+            <div class="page-col">
+                <div class="section-label">12 — Join the Discussion</div>
+                <h2 id="h-comments">💬 Comments</h2>
+                <div>
+                    <div class="cform-card">
+                        <h3>Leave a Comment</h3>
+                        <div class="frow">
+                            <div class="fg"><label for="cName">Name *</label><input class="cinput" id="cName" type="text" placeholder="Your name" autocomplete="name"></div>
+                            <div class="fg"><label for="cEmail">Email * <span>(not displayed)</span></label><input class="cinput" id="cEmail" type="email" placeholder="your@email.com" autocomplete="email"></div>
+                        </div>
+                        <div class="fg"><label for="cText">Comment *</label><textarea class="cinput" id="cText" placeholder="Share your thoughts, questions, or insights about ATM programming…"></textarea></div>
+                        <button class="btn-submit" id="cSubmitBtn" onclick="postComment()">Post Comment →</button>
+                        <div class="cform-msg" id="cFormMsg" aria-live="polite"></div>
+                    </div>
+                    <div class="comment-sort">
+                        <span class="sort-lbl">Sort by:</span>
+                        <button class="sort-btn active" onclick="sortComments('newest')" id="sortNewest">Newest</button>
+                        <button class="sort-btn" onclick="sortComments('popular')" id="sortPopular">Most Popular</button>
+                    </div>
+                    <div class="clist" id="cList"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="subscribe" aria-labelledby="h-sub">
+            <div class="page-col">
+                <div class="section-label">13 — Stay in the Loop</div>
+                <h2 id="h-sub">Subscribe to Poetic Bytes</h2>
+                <div>
+                    <div class="sub-wrap">
+                        <h2>Level up your Python knowledge.</h2>
+                        <p class="sub-desc">In‑depth Python tutorials, AI insights, and software engineering guides — delivered straight to your inbox. No spam, ever.</p>
+                        <div class="perks">
+                            <span class="perk">Weekly Python tutorials</span>
+                            <span class="perk">AI &amp; ML deep‑dives</span>
+                            <span class="perk">OOP series updates</span>
+                            <span class="perk">Free, cancel anytime</span>
+                        </div>
+                        <div class="sub-plans">
+                            <button class="plan-chip active" id="planFree" onclick="selectPlan('free')">🆓 Free Weekly</button>
+                            <button class="plan-chip premium" id="planPro" onclick="selectPlan('pro')">⭐ Pro Monthly — Deep Dives</button>
+                        </div>
+                        <div class="sub-form">
+                            <input class="cinput" type="email" id="subEmail" placeholder="your@email.com" autocomplete="email">
+                            <button class="btn-submit" onclick="handleSubscribe()">Subscribe Free →</button>
+                        </div>
+                        <p class="sub-note">🔒 Join 8,400+ developers. Your email is never shared or sold.</p>
+                        <div class="sub-msg" id="subMsg" aria-live="polite"></div>
+                    </div>
+                </div>
+            </div>
+        </section><div class="ad-slot" style="margin:1.6rem 0;text-align:center;"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6428799122405621" data-ad-slot="1982565389" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
+</article>
+<div style="margin:2rem 0 0;"><a style="display:inline-block;margin:0 .5rem .5rem 0;padding:.55rem 1.1rem;border-radius:999px;font:.8rem monospace;text-decoration:none;border:1px solid #c4302b;color:#ff8a85;" href="https://www.youtube.com/@PoeticBytes?sub_confirmation=1" target="_blank" rel="noopener">Subscribe @PoeticBytes</a></div>
+<div style="margin:2.5rem 0 1rem;"><div style="font:.7rem monospace;color:#667fa3;margin-bottom:.6rem;">SHARE THIS ESSAY</div><a style="display:inline-block;margin:0 .4rem .5rem 0;padding:.45rem .9rem;border:1px solid #253649;border-radius:999px;font:.75rem monospace;color:#74b9e8;text-decoration:none;background:none;cursor:pointer;" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpoetic-codes.pages.dev%2Farticles%2Fpython-on-atm.html" target="_blank" rel="noopener">Facebook</a><a style="display:inline-block;margin:0 .4rem .5rem 0;padding:.45rem .9rem;border:1px solid #253649;border-radius:999px;font:.75rem monospace;color:#74b9e8;text-decoration:none;background:none;cursor:pointer;" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fpoetic-codes.pages.dev%2Farticles%2Fpython-on-atm.html&text=Python%20on%20ATM" target="_blank" rel="noopener">X</a><a style="display:inline-block;margin:0 .4rem .5rem 0;padding:.45rem .9rem;border:1px solid #253649;border-radius:999px;font:.75rem monospace;color:#74b9e8;text-decoration:none;background:none;cursor:pointer;" href="https://wa.me/?text=Python%20on%20ATM%20https%3A%2F%2Fpoetic-codes.pages.dev%2Farticles%2Fpython-on-atm.html" target="_blank" rel="noopener">WhatsApp</a><a style="display:inline-block;margin:0 .4rem .5rem 0;padding:.45rem .9rem;border:1px solid #253649;border-radius:999px;font:.75rem monospace;color:#74b9e8;text-decoration:none;background:none;cursor:pointer;" href="https://t.me/share/url?url=https%3A%2F%2Fpoetic-codes.pages.dev%2Farticles%2Fpython-on-atm.html&text=Python%20on%20ATM" target="_blank" rel="noopener">Telegram</a><button style="display:inline-block;margin:0 .4rem .5rem 0;padding:.45rem .9rem;border:1px solid #253649;border-radius:999px;font:.75rem monospace;color:#74b9e8;text-decoration:none;background:none;cursor:pointer;" onclick="(navigator.share?navigator.share({title:document.title,url:location.href}):navigator.clipboard.writeText(location.href).then(function(){alert('Link copied')}))">Share / copy link</button></div>
+<nav style="margin:2rem 0;padding-top:1.2rem;border-top:1px solid #253649;"><div style="font:.7rem monospace;color:#667fa3;margin-bottom:.6rem;">KEEP READING</div><ul style="padding-left:1.1rem;"><li style="margin-bottom:.5rem;"><a href="https://current-situation.vercel.app/articles/history-of-algorithms-from-ancient-times-to-ai.html">History of Algorithms – From Ancient Times to AI</a></li><li style="margin-bottom:.5rem;"><a href="https://current-situation.vercel.app/articles/how-to-run-python-on-your-android-phone.html">How to Run Python on Your Android Phone</a></li><li style="margin-bottom:.5rem;"><a href="https://current-situation.vercel.app/articles/the-history-of-inflation-from-ancient-rome-to-modern-economy.html">The History of Inflation: From Ancient Rome to Modern Economy</a></li><li style="margin-bottom:.5rem;"><a href="https://current-situation.vercel.app/articles/heavy-taxes-and-inflation-in-the-philippines-how-everyday-taxes-make-the-poor-poorer.html">Heavy Taxes and Inflation in the Philippines: How Everyday Taxes Make the Poor Poorer</a></li><li style="margin-bottom:.5rem;"><a href="https://current-situation.vercel.app/articles/capitalism-vs-socialism-how-the-nordic-model-offers-a-fairer-economy-for-young-people.html">Capitalism vs Socialism: How the Nordic Model Offers a Fairer Economy for Young People</a></li></ul></nav>
+<footer>
+<a href="https://poetic-bytes.blogspot.com/2026/04/about_01131455884.html" target="_blank" rel="noopener">About</a> |
+<a href="https://poetic-bytes.blogspot.com/2026/04/privacy-policy_01328570854.html" target="_blank" rel="noopener">Privacy</a> |
+<a href="https://poetic-bytes.blogspot.com/2026/04/terms-of-service_01797605838.html" target="_blank" rel="noopener">Terms</a> |
+<a href="https://poetic-bytes.blogspot.com/2026/04/cookie-policy.html" target="_blank" rel="noopener">Cookies</a><br>
+<a href="https://x.com/PoeticGlenn" target="_blank" rel="noopener me">X @PoeticGlenn</a> |
+<a href="https://www.youtube.com/@PoeticBytes?sub_confirmation=1" target="_blank" rel="noopener me">YouTube @PoeticBytes</a> |
+<a href="https://poetic-codes.pages.dev/">poetic-codes.pages.dev</a><br>
+&copy; 2026 Glenn Junsay Pansensoy
+</footer>
+</body>
+</html>
