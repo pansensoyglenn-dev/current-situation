@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deploy a Flask App for Free on PythonAnywhere – Poetic Codes</title>
+<meta name="description" content="Deploy your Flask app for free on PythonAnywhere from an iPad. Every line of the WSGI file explained, plus real errors and fixes.">
+<meta name="keywords" content="Programming, essay, poetic bytes, glenn pansensoy">
+<meta name="author" content="Glenn Junsay Pansensoy">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://current-situation.vercel.app/articles/deploy-a-flask-app-for-free-on-pythonanywhere.html">
+<meta name="google-adsense-account" content="ca-pub-6428799122405621">
+<meta property="og:site_name" content="The Commonplace">
+<meta property="og:title" content="Deploy a Flask App for Free on PythonAnywhere">
+<meta property="og:description" content="Deploy your Flask app for free on PythonAnywhere from an iPad. Every line of the WSGI file explained, plus real errors and fixes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://current-situation.vercel.app/articles/deploy-a-flask-app-for-free-on-pythonanywhere.html">
+<meta property="og:image" content="https://poetic-codes.pages.dev/og-default.png">
+<meta property="article:section" content="Programming">
+<meta property="article:published_time" content="2026-12-13T05:20:44.390Z">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@PoeticGlenn">
+<meta name="twitter:creator" content="@PoeticGlenn">
+<meta name="twitter:title" content="Deploy a Flask App for Free on PythonAnywhere">
+<meta name="twitter:description" content="Deploy your Flask app for free on PythonAnywhere from an iPad. Every line of the WSGI file explained, plus real errors and fixes.">
+<meta name="twitter:image" content="https://poetic-codes.pages.dev/og-default.png">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Crimson+Pro:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Deploy a Flask App for Free on PythonAnywhere","author":{"@type":"Person","name":"Glenn Junsay Pansensoy","url":"https://x.com/PoeticGlenn","sameAs":["https://x.com/PoeticGlenn","https://www.youtube.com/@PoeticBytes"]},"publisher":{"@type":"Organization","name":"Poetic Codes","url":"https://poetic-codes.pages.dev/","sameAs":["https://x.com/PoeticGlenn","https://www.youtube.com/@PoeticBytes"]},"datePublished":"2026-12-13T05:20:44.390Z","description":"Deploy your Flask app for free on PythonAnywhere from an iPad. Every line of the WSGI file explained, plus real errors and fixes.","articleSection":"Programming","mainEntityOfPage":"https://current-situation.vercel.app/articles/deploy-a-flask-app-for-free-on-pythonanywhere.html","image":"https://poetic-codes.pages.dev/og-default.png"}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6428799122405621" crossorigin="anonymous"></script>
+<style>
+body{background:#0b0f17;color:#e6edf7;font-family:"Crimson Pro",Georgia,serif;font-size:1.2rem;max-width:720px;margin:0 auto;padding:1.5rem 1.25rem 3rem;line-height:1.8;overflow-wrap:break-word;}
+h1{font-family:"Cinzel Decorative",serif;font-size:clamp(1.3rem,5vw,2rem);line-height:1.3;margin:.5rem 0 .8rem;color:#fff;}
+h2,h3{font-family:"Cinzel Decorative",serif;color:#fff;line-height:1.35;margin:2rem 0 .8rem;font-size:1.25rem;}
+.meta{font-size:0.78rem;color:#8fa6c7;margin-bottom:1.5rem;font-family:monospace;}
+article p{text-align:left;hyphens:none;-webkit-hyphens:none;margin:0 0 1.3rem;}
+article li{margin-bottom:.5rem;}
+blockquote{margin:1.5rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid #74b9e8;color:#c9d6ea;font-style:italic;}
+a{color:#74b9e8;}
+img{max-width:100%;height:auto;border-radius:10px;}
+video{max-width:100%;border-radius:12px;}
+audio{width:100%;}
+iframe{max-width:100%;border-radius:12px;}
+.back{display:inline-block;margin-bottom:.5rem;font-size:0.8rem;font-family:monospace;color:#74b9e8;text-decoration:none;}
+footer{margin-top:3rem;padding-top:1.5rem;border-top:1px solid #253649;font-size:0.72rem;color:#8fa6c7;text-align:center;font-family:monospace;line-height:2;}
+</style>
+</head>
+<body>
+<a class="back" href="https://poetic-codes.pages.dev/">← The Commonplace</a>
+<article>
+<h1>Deploy a Flask App for Free on PythonAnywhere</h1>
+<div class="meta">Glenn Junsay Pansensoy · Programming · December 13, 2026</div>
+<p>Writing a Flask app is only half of the job. Until other people can open it in their browser, it is just a file on your device. In this lesson I take you through putting a Flask app on the internet for free, one step at a time, and I explain every line of the small file that connects Flask to the server. I did it all on an iPad, and I include the real errors I hit, because that is where most people get stuck.</p>
+
+<h2>What you will build</h2>
+<p>You will take a small Flask application that runs only on your own device and put it on the internet, at an address such as <code>https://YOURNAME.pythonanywhere.com</code>, for free. I did this from an iPad, with no laptop at all, using only Safari and the PythonAnywhere website. If it works on an iPad, it works anywhere.</p>
+<p>The example I use at the end is a real project: a farm-to-market ordering platform with 1,000 lines of Flask, a SQLite database, logins and roles. But the steps are the same for any Flask app, so to keep things simple the lesson uses a tiny <code>hello_app.py</code> that you can type in one minute. When it works, you can replace it with your own bigger app and nothing else changes.</p>
+<p>Here is what the free plan gives you, and what it asks in return. You get one web app on a <code>pythonanywhere.com</code> address, about 512 MiB of disk space and a small daily allowance of processing time (100 CPU seconds a day when I did this). HTTPS is switched on for you. In return, the app expires after one month unless you press a button to extend it, which is easy but you must remember it. Free accounts also can only reach some websites from inside your code, so an app that calls many outside services may need a paid plan later. For a lesson project, a prototype or a small community tool, that is plenty.</p>
+
+<h2>How a web app actually runs</h2>
+<p>When you type <code>python app.py</code> on your own computer, Flask starts a small test server that only you can reach. A real website needs something that is always listening, handling many visitors, and talking to the internet safely. On PythonAnywhere that job belongs to a server program that speaks a standard language called <strong>WSGI</strong> (Web Server Gateway Interface).</p>
+<p>WSGI is a simple agreement. The server looks in a file for a variable named <code>application</code>. That variable must be something it can call with each request, and Flask apps are exactly that. So the entire deployment comes down to three things: your code is in a folder, the server knows which folder, and one small WSGI file creates <code>application</code>. Everything else in this lesson is just getting those three things right.</p>
+
+<h2>Step 1: Create a free account</h2>
+<ol><li>Open <code>pythonanywhere.com</code> in your browser and tap <strong>Pricing &amp; signup</strong>, then <strong>Create a Beginner account</strong>.</li><li>Choose your username carefully. It becomes your web address, so <code>glenn</code> gives <code>glenn.pythonanywhere.com</code>. You cannot easily change it later.</li><li>Confirm your email, then log in. You land on the <strong>Dashboard</strong>.</li></ol><p>Throughout this lesson I write <code>YOURNAME</code> for your username. Everywhere you see it, type your own.</p>
+
+<h2>Step 2: Open a Bash console</h2>
+<p>A console is a command line that runs on PythonAnywhere's computer, not on yours. On the Dashboard, under <strong>New console</strong>, tap <strong>$ Bash</strong>. A black window opens with a prompt that ends in <code>$</code>.</p>
+<p>On an iPad, tap the black window once and the keyboard appears. The row of keys above it (Esc, Tab, Ctrl, arrows, brackets) is added by PythonAnywhere because iPad keyboards lack them. If you want to see more of the screen, tap the keyboard icon at the bottom right of the keyboard to hide it.</p><div>Tip: it is much easier to paste a long command than to type it. Copy it from this page, tap the console, hold, and choose Paste.</div>
+
+<h2>Step 3: Make a virtual environment and install Flask</h2>
+<p>A <strong>virtual environment</strong> is a private box of Python packages for one project, so that different projects cannot break each other. Type this in the console and press Return after each line:</p>
+<pre style="white-space:pre-wrap;word-break:break-word;border:1px solid #8B5E34;border-radius:8px"><code class="language-bash">mkvirtualenv my-virtualenv --python=python3.13
+pip install flask</code></pre><ol>
+<li><code>mkvirtualenv my-virtualenv --python=python3.13</code> creates the box and names it <code>my-virtualenv</code>. The <code>--python</code> part picks the Python version. Use the same version you will choose later on the Web tab. If <code>python3.13</code> is not found, try <code>python3.12</code>.</li>
+<li><code>pip install flask</code> installs Flask into the box. If your app needs other packages, list them here as well, one after another.</li>
+</ol><p>After this command the prompt starts with <code>(my-virtualenv)</code> in brackets. That tells you the box is active. If you ever open a new console, type <code>workon my-virtualenv</code> to switch it on again.</p>
+
+<h2>Step 4: Put your code in a folder</h2>
+<pre style="white-space:pre-wrap;word-break:break-word;border:1px solid #8B5E34;border-radius:8px"><code class="language-bash">mkdir ~/my_site
+cd ~/my_site</code></pre><p><code>mkdir</code> makes a folder, and <code>~</code> means your home directory. Be careful with the spelling: I once made <code>my_site</code> and typed <code>mysite</code> later, and nothing could be found. Pick one spelling and copy it everywhere.</p>
+<p>Now put the code inside. There are two ways, and on an iPad the second is more reliable:</p><ol><li><strong>Upload.</strong> Open the <strong>Files</strong> tab, go into <code>my_site</code>, and use <strong>Upload a file</strong>. If the folder is still empty afterwards, the upload did not happen. Check before moving on.</li><li><strong>Paste into the editor.</strong> On the Files tab, type a new file name such as <code>hello_app.py</code>, tap <strong>New file</strong>, paste your code, and tap <strong>Save</strong>.</li></ol><p>Here is the small app for this lesson. Save it as <code>hello_app.py</code> inside <code>my_site</code>:</p>
+<pre style="white-space:pre-wrap;word-break:break-word;border:1px solid #8B5E34;border-radius:8px"><code class="language-python">from flask import Flask
+
+
+def create_app():
+    app = Flask(__name__)
+
+    @app.route("/")
+    def home():
+        return "Hello from PythonAnywhere!"
+
+    return app</code></pre>
+
+<h2>hello_app.py, line by line</h2>
+<ol>
+<li><code>from flask import Flask</code> brings the <code>Flask</code> class into the file. Without this import, Python would not know what <code>Flask</code> means.</li>
+<li><code>def create_app():</code> starts a function whose only job is to build and return the application. This pattern is called an <strong>application factory</strong>. Big apps use it because it lets you create the app with different settings, for example for testing.</li>
+<li><code>app = Flask(__name__)</code> creates the app. <code>__name__</code> is the name of this file as Python sees it, and Flask uses it to find folders such as <code>templates</code> next to your code.</li>
+<li><code>@app.route("/")</code> is a <strong>decorator</strong>. It tells Flask that when someone visits the home page, which is the path <code>/</code>, the function just below must run.</li>
+<li><code>def home():</code> is that function. The name does not matter to visitors, but each function in one app needs its own name.</li>
+<li><code>return "Hello from PythonAnywhere!"</code> whatever you return becomes the page the visitor sees. Here it is plain text, and later it can be HTML or a template.</li>
+<li><code>return app</code> hands the finished app back to whoever called <code>create_app()</code>. Forgetting this line is a classic mistake, and the site then fails with an error about <code>NoneType</code>.</li>
+</ol><p>Before going on, let Python check the file for typing mistakes without running it:</p><div class="ad-slot" style="margin:1.6rem 0;text-align:center;"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6428799122405621" data-ad-slot="9585168014" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
+<pre style="white-space:pre-wrap;word-break:break-word;border:1px solid #8B5E34;border-radius:8px"><code class="language-bash">python -m py_compile ~/my_site/hello_app.py &amp;&amp; echo FILE_OK</code></pre><p>If it prints <code>FILE_OK</code>, the syntax is correct. If it prints an error with a line number, fix that line first. This one habit would have saved me an hour, as you will see in the troubleshooting section.</p><div><strong>A stray character can hide.</strong> When I pasted my big file into the editor, a single letter <code>w</code> ended up on a line by itself at the very end. <code>py_compile</code> did not complain, but when the app started it crashed with <code>NameError: name 'w' is not defined</code>. Always look at the very last lines of a pasted file. The command <code>tail -n 5 ~/my_site/hello_app.py</code> shows them.</div>
+
+<h2>Step 5: Create the web app</h2>
+<ol><li>Open the <strong>Web</strong> tab and tap <strong>Add a new web app</strong>. Tap <strong>Next</strong> on the page that shows your free address.</li><li>Choose <strong>Manual configuration</strong>, not Flask. The ready-made Flask choice assumes one file called <code>flask_app.py</code> and a variable called <code>app</code>, which does not fit an app factory.</li><li>Choose the same Python version you used for the virtual environment, then tap <strong>Next</strong>.</li></ol><p>You now see the configuration page. Scroll to the <strong>Code</strong> section and fill in two boxes:</p><ul><li><strong>Source code:</strong> <code>/home/YOURNAME/my_site</code></li><li><strong>Virtualenv:</strong> <code>/home/YOURNAME/.virtualenvs/my-virtualenv</code></li></ul><div>Type only the path. I once typed the path followed by a comma and the words from the instructions, and the page replied <em>This directory does not exist</em>. After you save a box, PythonAnywhere shows a red or green tick, so check that it is not red.</div>
+
+<h2>Step 6: Edit the WSGI file, line by line</h2>
+<p>On the same page, in the <strong>Code</strong> section, tap the link beginning <code>/var/www/</code> and ending <code>_wsgi.py</code>. This is the file the server reads. It already holds a sample "Hello World". Select everything and delete it, then paste this, replacing <code>YOURNAME</code>:</p>
+<pre style="white-space:pre-wrap;word-break:break-word;border:1px solid #8B5E34;border-radius:8px"><code class="language-python">import os, sys
+
+path = '/home/YOURNAME/my_site'
+if path not in sys.path:
+    sys.path.insert(0, path)
+
+os.environ['SECRET_KEY'] = 'paste-your-long-random-key-here'
+os.environ['COOKIE_SECURE'] = '1'
+
+from hello_app import create_app
+application = create_app()</code></pre><ol>
+<li><code>import os, sys</code> loads two standard modules. <code>os</code> talks to the operating system (we use it for settings) and <code>sys</code> controls where Python looks for code.</li>
+<li><code>path = '/home/YOURNAME/my_site'</code> stores the folder that holds your app, in a variable so we can use it twice.</li>
+<li><code>if path not in sys.path:</code> asks whether Python already knows about that folder. <code>sys.path</code> is the list of places Python searches when you write <code>import</code>.</li>
+<li><code>    sys.path.insert(0, path)</code> adds the folder to the front of the list. Without it, the next import fails with <code>ModuleNotFoundError</code>, because the server does not look inside your home folder by default.</li>
+<li><code>os.environ['SECRET_KEY'] = '...'</code> sets a setting called <code>SECRET_KEY</code>. Flask uses it to sign the login cookie, so anyone who knows it can forge a login. It must be long, random and private. The next section shows how to make one.</li>
+<li><code>os.environ['COOKIE_SECURE'] = '1'</code> a setting of my own app that tells the browser to send the login cookie only over HTTPS. PythonAnywhere gives you HTTPS automatically, so this is safe to switch on.</li>
+<li><code>from hello_app import create_app</code> imports the factory function from <code>hello_app.py</code>. It only works because of the <code>sys.path</code> lines above. The name before <code>import</code> is the file name without <code>.py</code>.</li>
+<li><code>application = create_app()</code> calls the factory and stores the result under the exact name <code>application</code>. This is the variable the WSGI server looks for. Any other name, such as <code>app</code>, will not be found.</li>
+</ol><p>Tap <strong>Save</strong> at the top right of the editor.</p>
+
+<h2>Making a SECRET_KEY the safe way</h2>
+<p>Do not invent a key from your phone number, birthday or a short word. Anyone can guess those. Let Python make one. In the console type:</p>
+<pre style="white-space:pre-wrap;word-break:break-word;border:1px solid #8B5E34;border-radius:8px"><code class="language-bash">python -c "import secrets; print(secrets.token_hex(32))"</code></pre><p>It prints 64 random letters and numbers. Copy them into the WSGI file between the quotes, in place of <code>paste-your-long-random-key-here</code>.</p><div><strong>Do not post this line.</strong> Never put your key in a screenshot, a GitHub repository or a chat message. If it leaks, replace it with a new one and reload the app. All logged-in users will simply have to log in again.</div><p><strong>The quote trap.</strong> Python needs plain straight quotes, written <code>'</code> and <code>"</code>. Some iPad and phone editors quietly change them into curly quotes <code>’</code> and <code>”</code>, which look almost the same. Python then reports <code>SyntaxError: unterminated string literal</code>, and that is exactly what stopped my site for ten minutes. If you meet it, you can replace the whole key line from the console instead of editing it by hand. The tool does not touch quotes at all:</p>
+<pre style="white-space:pre-wrap;word-break:break-word;border:1px solid #8B5E34;border-radius:8px"><code class="language-bash">python -c "import re,secrets;p='/var/www/YOURNAME_pythonanywhere_com_wsgi.py';q=chr(39);s=open(p).read();n='os.environ['+q+'SECRET_KEY'+q+']='+q+secrets.token_hex(32)+q;s=re.sub(r'(?m)^os\.environ.*SECRET_KEY.*$',lambda m:n,s);open(p,'w').write(s);print('DONE')"</code></pre><p>It looks scary, but it is five small ideas: read the file, build a new line using <code>chr(39)</code> (which is the straight single quote), replace the old key line with a regular expression, write the file back, and print <code>DONE</code>. Your WSGI file name is on the Web tab, and it is lower case with underscores, for example <code>glenn_pythonanywhere_com_wsgi.py</code>.</p>
+
+<h2>Step 7: Reload and visit your site</h2>
+<ol><li>Go to the <strong>Web</strong> tab and tap the big green <strong>Reload</strong> button at the top. Every time you change the code, the WSGI file or the virtualenv, you must press it again. Changes do nothing until you do.</li><li>Tap the link <code>YOURNAME.pythonanywhere.com</code>.</li></ol><p>You should see <strong>Hello from PythonAnywhere!</strong>. Congratulations, your Python code is on the internet.</p>
+
+<h2>When it says "Something went wrong"</h2>
+<p>Almost everybody sees this page at least once. It only means that Python crashed while starting your app, and the real reason is written in a log file. Do not guess. Read the log.</p>
+<p>On the Web tab there is a link called <strong>Error log</strong>, but on my iPad it opened a search page by mistake. The console works every time. Run:</p>
+<pre style="white-space:pre-wrap;word-break:break-word;border:1px solid #8B5E34;border-radius:8px"><code class="language-bash">tail -n 25 /var/log/YOURNAME.pythonanywhere.com.error.log</code></pre><p>The keyboard can hide the top of the output, so tap the keyboard icon to hide it. If there is a lot of text, show only the important lines:</p>
+<pre style="white-space:pre-wrap;word-break:break-word;border:1px solid #8B5E34;border-radius:8px"><code class="language-bash">grep -E "Error|File \"/home" /var/log/YOURNAME.pythonanywhere.com.error.log | tail -n 6</code></pre><p>The <strong>last</strong> error in the log is the one that matters, because older ones are from earlier attempts. Here is how to read the common ones:</p><ul><li><code>SyntaxError: unterminated string literal</code> means a quote is missing or curly. Look at the line named just above it. This was my problem.</li><li><code>ModuleNotFoundError: No module named 'flask'</code> means Flask is not in the virtual environment that the web app uses. Check the Virtualenv path on the Web tab, then run <code>pip install flask</code> inside that environment, and Reload.</li><li><code>ModuleNotFoundError: No module named 'hello_app'</code> means the folder is wrong or the file name differs. Compare the <code>path</code> line in the WSGI file with the output of <code>ls ~/my_site</code>.</li><li><code>NameError: name 'w' is not defined</code> (or any stray name) means an extra character is in your file. Look at the last lines with <code>tail</code>.</li><li><code>ImportError: cannot import name 'create_app'</code> means the function is spelled differently in the file, or the file in <code>my_site</code> is an older copy. Keep only one copy of the file, because a second copy in your home folder can confuse you.</li><li><code>sqlite3.OperationalError: unable to open database file</code> means the folder for the database is missing or not writable. See the next section.</li></ul><p>After each fix, Reload and look at the page again. If the error log does not change, the new log lines have not been written because the app never started, so look at the <strong>Server log</strong> link as well.</p>
+
+<h2>If your app has a database</h2>
+<p>My farm-to-market app stores everything in one SQLite file, <code>~/my_site/instance/coldchain.sqlite</code>. SQLite is perfect for this: it is a normal file, so there is nothing extra to install or pay for. Keep three habits.</p><ul><li><strong>Create the tables once.</strong> My app has a command for that. In the console, with the box active, run <code>cd ~/my_site</code> and then the command your app provides (mine is <code>flask --app coldchain_app init-db</code>). Do this before you visit the site for the first time.</li><li><strong>Create the first admin from the console.</strong> Never ship a default password. My app asks for an email and a password when I run <code>flask --app coldchain_app create-ops</code>, and the password is typed twice.</li><li><strong>Do not load demo data on the real site.</strong> Fake accounts with known passwords are a security hole once strangers can visit.</li></ul><p>On the free plan, remember that this file is the only copy of your data. Download it from the <strong>Files</strong> tab regularly. A weekly download takes 20 seconds and can save months of work.</p>
+
+<h2>Step 8: Keep the free site alive</h2>
+<p>Free web apps are switched off one month after you create or extend them. On the Web tab, under the green Reload button, you will see a date and a button that says <strong>Run until 1 month from today</strong>. Tap it once a month. Put a repeating reminder in your phone's calendar for the same day each month, because there is no other warning that I noticed.</p>
+<p>Also remember that the free plan has a daily processing limit. If your site suddenly stops answering late in the day, a busy day may have used up the allowance, and it will come back the next day.</p>
+
+<h2>Common mistakes</h2>
+<ul><li>Forgetting to press <strong>Reload</strong> after every change.</li><li>Spelling the folder two different ways, for example <code>my_site</code> and <code>mysite</code>.</li><li>Choosing the ready-made Flask option when your app uses a factory function.</li><li>Using curly quotes in the WSGI file because the editor changed them.</li><li>Naming the variable <code>app</code> instead of <code>application</code> in the WSGI file.</li><li>Using a short or guessable <code>SECRET_KEY</code>, or showing it in a screenshot.</li><li>Installing Flask in the console but forgetting to set the Virtualenv path on the Web tab.</li><li>Never downloading the database file.</li></ul>
+
+<h2>Where to go from here</h2>
+<ul><li><strong>Add your own app.</strong> Replace <code>hello_app.py</code> with your code, change the import line in the WSGI file to match, and Reload.</li><li><strong>Make it feel like an app.</strong> A small manifest file and icon let people add the site to their home screen.</li><li><strong>Use your own domain.</strong> That needs a paid plan, but the app code stays the same.</li><li><strong>Move to a bigger host.</strong> If your app grows, the same factory pattern works on any other host that supports WSGI.</li></ul><div class="ad-slot" style="margin:1.6rem 0;text-align:center;"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6428799122405621" data-ad-slot="1982565389" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
+</article>
+<div style="margin:2rem 0 0;"><a style="display:inline-block;margin:0 .5rem .5rem 0;padding:.55rem 1.1rem;border-radius:999px;font:.8rem monospace;text-decoration:none;border:1px solid #c4302b;color:#ff8a85;" href="https://www.youtube.com/@PoeticBytes?sub_confirmation=1" target="_blank" rel="noopener">Subscribe @PoeticBytes</a></div>
+<div style="margin:2.5rem 0 1rem;"><div style="font:.7rem monospace;color:#667fa3;margin-bottom:.6rem;">SHARE THIS ESSAY</div><a style="display:inline-block;margin:0 .4rem .5rem 0;padding:.45rem .9rem;border:1px solid #253649;border-radius:999px;font:.75rem monospace;color:#74b9e8;text-decoration:none;background:none;cursor:pointer;" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpoetic-codes.pages.dev%2Farticles%2Fdeploy-a-flask-app-for-free-on-pythonanywhere.html" target="_blank" rel="noopener">Facebook</a><a style="display:inline-block;margin:0 .4rem .5rem 0;padding:.45rem .9rem;border:1px solid #253649;border-radius:999px;font:.75rem monospace;color:#74b9e8;text-decoration:none;background:none;cursor:pointer;" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fpoetic-codes.pages.dev%2Farticles%2Fdeploy-a-flask-app-for-free-on-pythonanywhere.html&text=Deploy%20a%20Flask%20App%20for%20Free%20on%20PythonAnywhere" target="_blank" rel="noopener">X</a><a style="display:inline-block;margin:0 .4rem .5rem 0;padding:.45rem .9rem;border:1px solid #253649;border-radius:999px;font:.75rem monospace;color:#74b9e8;text-decoration:none;background:none;cursor:pointer;" href="https://wa.me/?text=Deploy%20a%20Flask%20App%20for%20Free%20on%20PythonAnywhere%20https%3A%2F%2Fpoetic-codes.pages.dev%2Farticles%2Fdeploy-a-flask-app-for-free-on-pythonanywhere.html" target="_blank" rel="noopener">WhatsApp</a><a style="display:inline-block;margin:0 .4rem .5rem 0;padding:.45rem .9rem;border:1px solid #253649;border-radius:999px;font:.75rem monospace;color:#74b9e8;text-decoration:none;background:none;cursor:pointer;" href="https://t.me/share/url?url=https%3A%2F%2Fpoetic-codes.pages.dev%2Farticles%2Fdeploy-a-flask-app-for-free-on-pythonanywhere.html&text=Deploy%20a%20Flask%20App%20for%20Free%20on%20PythonAnywhere" target="_blank" rel="noopener">Telegram</a><button style="display:inline-block;margin:0 .4rem .5rem 0;padding:.45rem .9rem;border:1px solid #253649;border-radius:999px;font:.75rem monospace;color:#74b9e8;text-decoration:none;background:none;cursor:pointer;" onclick="(navigator.share?navigator.share({title:document.title,url:location.href}):navigator.clipboard.writeText(location.href).then(function(){alert('Link copied')}))">Share / copy link</button></div>
+<nav style="margin:2rem 0;padding-top:1.2rem;border-top:1px solid #253649;"><div style="font:.7rem monospace;color:#667fa3;margin-bottom:.6rem;">KEEP READING</div><ul style="padding-left:1.1rem;"><li style="margin-bottom:.5rem;"><a href="https://current-situation.vercel.app/articles/the-price-of-staying-alive-philippines-poverty-essay.html">The Price of Staying Alive: Philippines Poverty Essay</a></li><li style="margin-bottom:.5rem;"><a href="https://current-situation.vercel.app/articles/build-a-flask-compound-interest-calculator-in-python.html">Build a Flask Compound Interest Calculator in Python</a></li><li style="margin-bottom:.5rem;"><a href="https://current-situation.vercel.app/articles/china-from-the-opium-war-to-the-factory-of-the-world.html">China: From the Opium War to the Factory of the World</a></li><li style="margin-bottom:.5rem;"><a href="https://current-situation.vercel.app/articles/filipino-culture-and-corruption-a-closer-look-at-causes.html">Filipino Culture and Corruption: A Closer Look at Causes</a></li><li style="margin-bottom:.5rem;"><a href="https://current-situation.vercel.app/articles/build-a-flask-program-that-solves-an-algebraic-equation.html">Build a Flask Program that Solves an Algebraic Equation</a></li></ul></nav>
+<footer>
+<a href="https://poetic-bytes.blogspot.com/2026/04/about_01131455884.html" target="_blank" rel="noopener">About</a> |
+<a href="https://poetic-bytes.blogspot.com/2026/04/privacy-policy_01328570854.html" target="_blank" rel="noopener">Privacy</a> |
+<a href="https://poetic-bytes.blogspot.com/2026/04/terms-of-service_01797605838.html" target="_blank" rel="noopener">Terms</a> |
+<a href="https://poetic-bytes.blogspot.com/2026/04/cookie-policy.html" target="_blank" rel="noopener">Cookies</a><br>
+<a href="https://x.com/PoeticGlenn" target="_blank" rel="noopener me">X @PoeticGlenn</a> |
+<a href="https://www.youtube.com/@PoeticBytes?sub_confirmation=1" target="_blank" rel="noopener me">YouTube @PoeticBytes</a> |
+<a href="https://poetic-codes.pages.dev/">poetic-codes.pages.dev</a><br>
+&copy; 2026 Glenn Junsay Pansensoy
+</footer>
+</body>
+</html>
